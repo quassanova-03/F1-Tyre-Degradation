@@ -1,0 +1,4 @@
+Compound,Source,Driver,Session,Stint,LapNumbers,NumberOfLaps,FirstTyreAgeLaps,MedianLapTimeSeconds,MedianEstimatedFuelKg
+HARD,perez_race_proxy,PER,R,2,"32,33,34,35,36",5,4,79.337,54.15384615384615
+MEDIUM,practice,VER,FP2,4,"13,14,15,16,17",5,4,80.189,
+SOFT,practice,VER,FP2,5,"24,25,26,27,28",5,4,79.472,

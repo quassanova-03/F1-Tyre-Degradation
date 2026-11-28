@@ -1,0 +1,289 @@
+Session,Driver,LapNumber,Stint,Compound,TyreLife,FreshTyre,PitInTime,PitOutTime,TrackStatus,IsAccurate,Deleted,FastF1Generated,LapTimeSeconds
+FP1,PER,1.0,1.0,TEST_UNKNOWN,1.0,True,,0 days 00:15:07.061000,1,False,False,False,
+FP1,PER,2.0,1.0,TEST_UNKNOWN,2.0,True,,,1,True,False,False,78.781
+FP1,PER,3.0,1.0,TEST_UNKNOWN,3.0,True,,,1,True,False,False,112.688
+FP1,PER,4.0,1.0,TEST_UNKNOWN,4.0,True,,,1,True,False,False,77.465
+FP1,PER,5.0,1.0,TEST_UNKNOWN,5.0,True,0 days 00:23:20.037000,,1,False,False,False,97.697
+FP1,PER,6.0,2.0,MEDIUM,1.0,True,,0 days 00:23:44.974000,1,False,False,False,127.645
+FP1,PER,7.0,2.0,MEDIUM,2.0,True,,,1,True,False,False,76.42
+FP1,PER,8.0,2.0,MEDIUM,3.0,True,,,1,True,False,False,114.279
+FP1,PER,9.0,2.0,MEDIUM,4.0,True,,,1,True,False,False,98.247
+FP1,PER,10.0,2.0,MEDIUM,5.0,True,,,1,True,False,False,84.734
+FP1,PER,11.0,2.0,MEDIUM,6.0,True,,,1,True,False,False,116.267
+FP1,PER,12.0,2.0,MEDIUM,7.0,True,0 days 00:35:02.243000,,1,False,False,False,84.619
+FP1,PER,13.0,3.0,SOFT,1.0,True,,0 days 00:42:15.063000,1,False,False,False,
+FP1,PER,14.0,3.0,SOFT,2.0,True,,,1,True,False,False,75.374
+FP1,PER,15.0,3.0,SOFT,3.0,True,,,1,True,False,False,110.056
+FP1,PER,16.0,3.0,SOFT,4.0,True,,,1,True,False,False,113.654
+FP1,PER,17.0,3.0,SOFT,5.0,True,,,1,True,False,False,75.591
+FP1,PER,18.0,3.0,SOFT,6.0,True,0 days 00:51:38.647000,,1,False,False,False,86.644
+FP1,PER,19.0,4.0,MEDIUM,8.0,False,,0 days 00:58:46.561000,1,False,False,False,
+FP1,PER,20.0,4.0,MEDIUM,9.0,False,,,1,True,False,False,80.984
+FP1,PER,21.0,4.0,MEDIUM,10.0,False,,,1,True,False,False,81.349
+FP1,PER,22.0,4.0,MEDIUM,11.0,False,,,1,True,False,False,81.145
+FP1,PER,23.0,4.0,MEDIUM,12.0,False,,,1,True,False,False,81.428
+FP1,PER,24.0,4.0,MEDIUM,13.0,False,,,1,True,False,False,80.98
+FP1,PER,25.0,4.0,MEDIUM,14.0,False,,,1,True,False,False,80.872
+FP1,PER,26.0,4.0,MEDIUM,15.0,False,,,1,True,False,False,81.794
+FP1,PER,27.0,4.0,MEDIUM,16.0,False,,,1,True,False,False,81.824
+FP1,PER,28.0,4.0,MEDIUM,17.0,False,,,1,True,False,False,81.82
+FP1,PER,29.0,4.0,MEDIUM,18.0,False,0 days 01:14:09.092000,,1,False,False,False,85.044
+FP1,PER,30.0,5.0,SOFT,7.0,False,,0 days 01:14:30.888000,1,False,False,False,99.076
+FP1,PER,31.0,5.0,SOFT,8.0,False,,,1,True,False,False,135.98
+FP1,PER,32.0,5.0,SOFT,9.0,False,0 days 01:19:58.054000,,1,False,False,False,113.946
+FP1,VER,1.0,1.0,TEST_UNKNOWN,1.0,True,,0 days 00:16:16.420000,1,False,False,False,
+FP1,VER,2.0,1.0,TEST_UNKNOWN,2.0,True,,,1,True,False,False,77.425
+FP1,VER,3.0,1.0,TEST_UNKNOWN,3.0,True,,,1,True,False,False,124.953
+FP1,VER,4.0,1.0,TEST_UNKNOWN,4.0,True,,,1,True,False,False,76.583
+FP1,VER,5.0,1.0,TEST_UNKNOWN,5.0,True,0 days 00:24:03.536000,,1,False,False,False,98.176
+FP1,VER,6.0,2.0,MEDIUM,1.0,True,,0 days 00:24:27.051000,1,False,False,False,114.649
+FP1,VER,7.0,2.0,MEDIUM,2.0,True,,,1,True,False,False,75.945
+FP1,VER,8.0,2.0,MEDIUM,3.0,True,,,1,True,False,False,137.411
+FP1,VER,9.0,2.0,MEDIUM,4.0,True,,,1,True,False,False,123.558
+FP1,VER,10.0,2.0,MEDIUM,5.0,True,,,1,True,False,False,76.106
+FP1,VER,11.0,2.0,MEDIUM,6.0,True,0 days 00:34:23.056000,,1,False,False,False,91.858
+FP1,VER,12.0,3.0,SOFT,1.0,True,,0 days 00:43:08.594000,1,False,False,False,
+FP1,VER,13.0,3.0,SOFT,2.0,True,,,1,True,False,False,74.606
+FP1,VER,14.0,3.0,SOFT,3.0,True,0 days 00:47:36.261000,,1,False,False,False,88.376
+FP1,VER,15.0,4.0,SOFT,4.0,False,,0 days 00:54:03.473000,1,False,False,False,
+FP1,VER,16.0,4.0,SOFT,5.0,False,,,1,True,False,False,81.529
+FP1,VER,17.0,4.0,SOFT,6.0,False,,,1,True,False,False,81.096
+FP1,VER,18.0,4.0,SOFT,7.0,False,,,1,True,False,False,81.026
+FP1,VER,19.0,4.0,SOFT,8.0,False,,,1,True,False,False,81.084
+FP1,VER,20.0,4.0,SOFT,9.0,False,,,1,True,False,False,80.921
+FP1,VER,21.0,4.0,SOFT,10.0,False,,,1,True,False,False,80.933
+FP1,VER,22.0,4.0,SOFT,11.0,False,,,1,True,False,False,81.469
+FP1,VER,23.0,4.0,SOFT,12.0,False,,,1,True,False,False,81.05
+FP1,VER,24.0,4.0,SOFT,13.0,False,,,1,True,False,False,81.248
+FP1,VER,25.0,4.0,SOFT,14.0,False,,,1,True,False,False,81.029
+FP1,VER,26.0,4.0,SOFT,15.0,False,,,1,True,False,False,80.859
+FP1,VER,27.0,4.0,SOFT,16.0,False,,,1,True,False,False,80.789
+FP1,VER,28.0,4.0,SOFT,17.0,False,0 days 01:13:14.483000,,1,False,False,False,84.014
+FP1,VER,29.0,5.0,MEDIUM,7.0,False,,0 days 01:13:37.170000,1,False,False,False,99.976
+FP1,VER,30.0,5.0,MEDIUM,8.0,False,,,1,True,False,False,79.577
+FP1,VER,31.0,5.0,MEDIUM,9.0,False,,,1,True,False,False,149.658
+FP1,VER,32.0,5.0,MEDIUM,10.0,False,0 days 01:20:37.444000,,1,False,False,False,113.755
+FP2,PER,1.0,1.0,TEST_UNKNOWN,1.0,True,,0 days 00:16:01.286000,1,False,False,False,
+FP2,PER,2.0,1.0,TEST_UNKNOWN,2.0,True,,,1,True,False,False,96.067
+FP2,PER,3.0,1.0,TEST_UNKNOWN,3.0,True,,,1,True,False,False,116.09
+FP2,PER,4.0,1.0,TEST_UNKNOWN,4.0,True,,,1,True,False,False,76.982
+FP2,PER,5.0,1.0,TEST_UNKNOWN,5.0,True,0 days 00:24:32.686000,,1,False,False,False,92.805
+FP2,PER,6.0,2.0,MEDIUM,1.0,True,,0 days 00:24:58.139000,1,False,False,False,123.461
+FP2,PER,7.0,2.0,MEDIUM,2.0,True,,,1,True,False,False,75.524
+FP2,PER,8.0,2.0,MEDIUM,3.0,True,,,1,True,False,False,113.753
+FP2,PER,9.0,2.0,MEDIUM,4.0,True,,,1,True,False,False,112.372
+FP2,PER,10.0,2.0,MEDIUM,5.0,True,,,1,True,False,False,75.529
+FP2,PER,11.0,2.0,MEDIUM,6.0,True,0 days 00:34:24.867000,,1,False,False,False,91.542
+FP2,PER,12.0,3.0,SOFT,1.0,True,,0 days 00:45:56.250000,1,False,False,False,
+FP2,PER,13.0,3.0,SOFT,2.0,True,,,1,True,False,False,74.219
+FP2,PER,14.0,3.0,SOFT,3.0,True,0 days 00:50:21.731000,,1,False,False,False,88.563
+FP2,PER,15.0,4.0,SOFT,4.0,False,,0 days 00:56:20.977000,1,False,False,False,
+FP2,PER,16.0,4.0,SOFT,5.0,False,,,1,True,False,False,80.625
+FP2,PER,17.0,4.0,SOFT,6.0,False,,,1,True,False,False,84.451
+FP2,PER,18.0,4.0,SOFT,7.0,False,,,1,True,False,False,79.572
+FP2,PER,19.0,4.0,SOFT,8.0,False,,,1,True,False,False,79.876
+FP2,PER,20.0,4.0,SOFT,9.0,False,,,1,True,False,False,80.327
+FP2,PER,21.0,4.0,SOFT,10.0,False,,,1,True,False,False,80.959
+FP2,PER,22.0,4.0,SOFT,11.0,False,,,1,True,False,False,81.009
+FP2,PER,23.0,4.0,SOFT,12.0,False,,,1,True,False,False,85.967
+FP2,PER,24.0,4.0,SOFT,13.0,False,,,1,True,False,False,80.53
+FP2,PER,25.0,4.0,SOFT,14.0,False,,,1,True,False,False,80.665
+FP2,PER,26.0,4.0,SOFT,15.0,False,,,1,True,False,False,81.007
+FP2,PER,27.0,4.0,SOFT,16.0,False,0 days 01:14:16.230000,,1,False,False,False,84.812
+FP2,PER,28.0,5.0,MEDIUM,7.0,False,,0 days 01:14:38.246000,1,False,False,False,99.215
+FP2,PER,29.0,5.0,MEDIUM,8.0,False,,,1,True,False,False,147.608
+FP2,PER,30.0,5.0,MEDIUM,9.0,False,0 days 01:20:01.148000,,1,False,False,False,98.114
+FP2,VER,1.0,1.0,TEST_UNKNOWN,1.0,True,,0 days 00:16:15.286000,1,False,False,False,
+FP2,VER,2.0,1.0,TEST_UNKNOWN,2.0,True,,,1,True,False,False,75.655
+FP2,VER,3.0,1.0,TEST_UNKNOWN,3.0,True,,,1,True,False,False,125.478
+FP2,VER,4.0,1.0,TEST_UNKNOWN,4.0,True,,,1,True,False,False,75.718
+FP2,VER,5.0,1.0,TEST_UNKNOWN,5.0,True,0 days 00:24:05.343000,,1,False,False,False,88.2
+FP2,VER,6.0,2.0,MEDIUM,1.0,True,,0 days 00:24:33.296000,1,False,False,False,135.249
+FP2,VER,7.0,2.0,MEDIUM,2.0,True,,,1,True,False,False,74.968
+FP2,VER,8.0,2.0,MEDIUM,3.0,True,0 days 00:29:22.620000,,1,False,False,False,107.059
+FP2,VER,9.0,3.0,SOFT,1.0,True,,0 days 00:37:06.287000,1,False,False,False,
+FP2,VER,10.0,3.0,SOFT,2.0,True,,,1,True,False,False,73.907
+FP2,VER,11.0,3.0,SOFT,3.0,True,0 days 00:41:33.893000,,1,False,False,False,91.981
+FP2,VER,12.0,4.0,MEDIUM,4.0,False,,0 days 00:47:17.592000,1,False,False,False,
+FP2,VER,13.0,4.0,MEDIUM,5.0,False,,,1,True,False,False,80.186
+FP2,VER,14.0,4.0,MEDIUM,6.0,False,,,1,True,False,False,79.654
+FP2,VER,15.0,4.0,MEDIUM,7.0,False,,,1,True,False,False,80.302
+FP2,VER,16.0,4.0,MEDIUM,8.0,False,,,1,True,False,False,80.349
+FP2,VER,17.0,4.0,MEDIUM,9.0,False,,,1,True,False,False,80.189
+FP2,VER,18.0,4.0,MEDIUM,10.0,False,,,1,True,False,False,79.877
+FP2,VER,19.0,4.0,MEDIUM,11.0,False,,,1,True,False,False,79.713
+FP2,VER,20.0,4.0,MEDIUM,12.0,False,,,1,True,False,False,79.623
+FP2,VER,21.0,4.0,MEDIUM,13.0,False,,,1,True,False,False,79.63
+FP2,VER,22.0,4.0,MEDIUM,14.0,False,0 days 01:02:26.754000,,1,False,False,False,83.402
+FP2,VER,23.0,5.0,SOFT,4.0,False,,0 days 01:02:49.066000,1,False,False,False,100.751
+FP2,VER,24.0,5.0,SOFT,5.0,False,,,1,True,False,False,79.17
+FP2,VER,25.0,5.0,SOFT,6.0,False,,,1,True,False,False,79.103
+FP2,VER,26.0,5.0,SOFT,7.0,False,,,1,True,False,False,79.48
+FP2,VER,27.0,5.0,SOFT,8.0,False,,,1,True,False,False,79.472
+FP2,VER,28.0,5.0,SOFT,9.0,False,,,1,True,False,False,79.583
+FP2,VER,29.0,5.0,SOFT,10.0,False,,,1,True,False,False,85.581
+FP2,VER,30.0,5.0,SOFT,11.0,False,,,1,True,False,False,79.426
+FP2,VER,31.0,5.0,SOFT,12.0,False,,,1,True,False,False,79.456
+FP2,VER,32.0,5.0,SOFT,13.0,False,,,1,True,False,False,78.679
+FP2,VER,33.0,5.0,SOFT,14.0,False,,,1,True,False,False,163.315
+FP2,VER,34.0,5.0,SOFT,15.0,False,0 days 01:20:44.601000,,1,False,False,False,113.863
+FP3,PER,1.0,1.0,SOFT,1.0,True,,0 days 00:15:04.562000,1,False,False,False,
+FP3,PER,2.0,1.0,SOFT,2.0,True,,,1,True,False,False,73.914
+FP3,PER,3.0,1.0,SOFT,3.0,True,,,1,True,False,False,148.933
+FP3,PER,4.0,1.0,SOFT,4.0,True,,,1,True,False,False,109.734
+FP3,PER,5.0,1.0,SOFT,5.0,True,0 days 00:24:03.053000,,15,False,False,False,
+FP3,PER,6.0,2.0,INTERMEDIATE,1.0,True,,0 days 00:59:11.562000,1,False,False,False,
+FP3,PER,7.0,2.0,INTERMEDIATE,2.0,True,,,1,True,False,False,85.06
+FP3,PER,8.0,2.0,INTERMEDIATE,3.0,True,,,1,True,False,False,124.208
+FP3,PER,9.0,2.0,INTERMEDIATE,4.0,True,,,1,True,False,False,84.682
+FP3,PER,10.0,2.0,INTERMEDIATE,5.0,True,0 days 01:07:38.100000,,1,False,False,False,111.685
+FP3,PER,11.0,3.0,SOFT,1.0,True,,0 days 01:12:04.939000,1,False,False,False,
+FP3,PER,12.0,3.0,SOFT,2.0,True,,,1,True,False,False,81.317
+FP3,PER,13.0,3.0,SOFT,3.0,True,,,1,True,False,False,106.612
+FP3,PER,14.0,3.0,SOFT,4.0,True,0 days 01:18:39.822000,,1,False,False,False,115.489
+FP3,VER,1.0,1.0,SOFT,1.0,True,,0 days 00:15:57.546000,1,False,False,False,
+FP3,VER,2.0,1.0,SOFT,2.0,True,,,1,True,False,False,73.664
+FP3,VER,3.0,1.0,SOFT,3.0,True,,,1,True,False,False,151.157
+FP3,VER,4.0,1.0,SOFT,4.0,True,0 days 00:25:23.661000,,15,False,False,False,
+FP3,VER,5.0,2.0,INTERMEDIATE,1.0,True,,0 days 00:59:30.733000,1,False,False,False,
+FP3,VER,6.0,2.0,INTERMEDIATE,2.0,True,,,1,True,False,False,84.1
+FP3,VER,7.0,2.0,INTERMEDIATE,3.0,True,0 days 01:04:19.775000,,1,False,False,False,109.298
+FP3,VER,8.0,3.0,INTERMEDIATE,4.0,False,,0 days 01:04:38.212000,1,False,False,False,137.476
+FP3,VER,9.0,3.0,INTERMEDIATE,5.0,False,,,1,True,False,False,83.272
+FP3,VER,10.0,3.0,INTERMEDIATE,6.0,False,0 days 01:09:39.238000,,1,False,False,False,98.725
+FP3,VER,11.0,4.0,SOFT,1.0,True,0 days 01:13:28.328000,0 days 01:11:49.548000,1,False,False,False,
+FP3,VER,12.0,5.0,SOFT,2.0,False,,0 days 01:13:44.937000,1,False,False,False,111.136
+FP3,VER,13.0,5.0,SOFT,3.0,False,,,1,True,False,False,103.93
+FP3,VER,14.0,5.0,SOFT,4.0,False,0 days 01:19:04.181000,,1,False,False,False,120.799
+R,PER,1.0,1.0,MEDIUM,1.0,True,,,1,False,False,False,90.355
+R,PER,2.0,1.0,MEDIUM,2.0,True,,,1,True,False,False,81.724
+R,PER,3.0,1.0,MEDIUM,3.0,True,,,1,True,False,False,81.953
+R,PER,4.0,1.0,MEDIUM,4.0,True,,,1,True,False,False,80.936
+R,PER,5.0,1.0,MEDIUM,5.0,True,,,1,True,False,False,81.824
+R,PER,6.0,1.0,MEDIUM,6.0,True,,,1,True,False,False,80.908
+R,PER,7.0,1.0,MEDIUM,7.0,True,,,1,True,False,False,81.245
+R,PER,8.0,1.0,MEDIUM,8.0,True,,,1,True,False,False,81.102
+R,PER,9.0,1.0,MEDIUM,9.0,True,,,1,True,False,False,81.01
+R,PER,10.0,1.0,MEDIUM,10.0,True,,,1,True,False,False,81.266
+R,PER,11.0,1.0,MEDIUM,11.0,True,,,1,True,False,False,81.616
+R,PER,12.0,1.0,MEDIUM,12.0,True,,,1,True,False,False,81.597
+R,PER,13.0,1.0,MEDIUM,13.0,True,,,1,True,False,False,81.592
+R,PER,14.0,1.0,MEDIUM,14.0,True,,,1,True,False,False,81.329
+R,PER,15.0,1.0,MEDIUM,15.0,True,,,1,True,False,False,81.327
+R,PER,16.0,1.0,MEDIUM,16.0,True,,,1,True,False,False,81.033
+R,PER,17.0,1.0,MEDIUM,17.0,True,,,1,True,False,False,81.115
+R,PER,18.0,1.0,MEDIUM,18.0,True,,,1,True,False,False,80.824
+R,PER,19.0,1.0,MEDIUM,19.0,True,,,1,True,False,False,81.128
+R,PER,20.0,1.0,MEDIUM,20.0,True,,,1,True,False,False,80.547
+R,PER,21.0,1.0,MEDIUM,21.0,True,,,1,True,False,False,80.256
+R,PER,22.0,1.0,MEDIUM,22.0,True,,,1,True,False,False,80.315
+R,PER,23.0,1.0,MEDIUM,23.0,True,,,1,True,False,False,80.69
+R,PER,24.0,1.0,MEDIUM,24.0,True,,,1,True,False,False,80.828
+R,PER,25.0,1.0,MEDIUM,25.0,True,,,1,True,False,False,81.062
+R,PER,26.0,1.0,MEDIUM,26.0,True,,,1,True,False,False,81.244
+R,PER,27.0,1.0,MEDIUM,27.0,True,0 days 01:38:57.486000,,1,False,False,False,85.177
+R,PER,28.0,2.0,HARD,1.0,True,,0 days 01:39:19.204000,1,False,False,False,98.204
+R,PER,29.0,2.0,HARD,2.0,True,,,1,True,False,False,78.645
+R,PER,30.0,2.0,HARD,3.0,True,,,1,True,False,False,80.419
+R,PER,31.0,2.0,HARD,4.0,True,,,1,True,False,False,78.786
+R,PER,32.0,2.0,HARD,5.0,True,,,1,True,False,False,79.53
+R,PER,33.0,2.0,HARD,6.0,True,,,1,True,False,False,79.337
+R,PER,34.0,2.0,HARD,7.0,True,,,1,True,False,False,78.817
+R,PER,35.0,2.0,HARD,8.0,True,,,1,True,False,False,78.784
+R,PER,36.0,2.0,HARD,9.0,True,,,1,True,False,False,79.553
+R,PER,37.0,2.0,HARD,10.0,True,,,1,True,False,False,79.296
+R,PER,38.0,2.0,HARD,11.0,True,,,1,True,False,False,79.247
+R,PER,39.0,2.0,HARD,12.0,True,,,1,True,False,False,79.31
+R,PER,40.0,2.0,HARD,13.0,True,,,1,True,False,False,79.191
+R,PER,41.0,2.0,HARD,14.0,True,,,1,True,False,False,79.201
+R,PER,42.0,2.0,HARD,15.0,True,,,1,True,False,False,78.907
+R,PER,43.0,2.0,HARD,16.0,True,,,1,True,False,False,79.068
+R,PER,44.0,2.0,HARD,17.0,True,,,1,True,False,False,79.504
+R,PER,45.0,2.0,HARD,18.0,True,,,1,True,False,False,79.6
+R,PER,46.0,2.0,HARD,19.0,True,,,1,True,False,False,79.367
+R,PER,47.0,2.0,HARD,20.0,True,,,1,True,False,False,78.907
+R,PER,48.0,2.0,HARD,21.0,True,,,1,True,False,False,79.179
+R,PER,49.0,2.0,HARD,22.0,True,,,1,True,False,False,79.4
+R,PER,50.0,2.0,HARD,23.0,True,0 days 02:09:42.859000,,1,False,False,False,83.039
+R,PER,51.0,3.0,SOFT,1.0,True,,0 days 02:10:04.249000,1,False,False,False,95.599
+R,PER,52.0,3.0,SOFT,2.0,True,,,1,True,False,False,76.666
+R,PER,53.0,3.0,SOFT,3.0,True,,,1,True,False,False,77.122
+R,PER,54.0,3.0,SOFT,4.0,True,,,1,True,False,False,77.543
+R,PER,55.0,3.0,SOFT,5.0,True,,,1,True,False,False,77.776
+R,PER,56.0,3.0,SOFT,6.0,True,,,1,True,False,False,77.484
+R,PER,57.0,3.0,SOFT,7.0,True,,,1,True,False,False,77.44
+R,PER,58.0,3.0,SOFT,8.0,True,,,1,True,False,False,77.931
+R,PER,59.0,3.0,SOFT,9.0,True,,,1,True,False,False,78.623
+R,PER,60.0,3.0,SOFT,10.0,True,,,1,True,False,False,78.415
+R,PER,61.0,3.0,SOFT,11.0,True,,,1,True,False,False,77.789
+R,PER,62.0,3.0,SOFT,12.0,True,,,1,True,False,False,77.793
+R,PER,63.0,3.0,SOFT,13.0,True,,,1,True,False,False,77.828
+R,PER,64.0,3.0,SOFT,14.0,True,,,1,True,False,False,77.91
+R,PER,65.0,3.0,SOFT,15.0,True,,,1,True,False,False,78.476
+R,PER,66.0,3.0,SOFT,16.0,True,,,1,True,False,False,80.063
+R,VER,1.0,1.0,MEDIUM,1.0,True,,,1,False,False,False,83.935
+R,VER,2.0,1.0,MEDIUM,2.0,True,,,1,True,False,False,80.402
+R,VER,3.0,1.0,MEDIUM,3.0,True,,,1,True,False,False,80.499
+R,VER,4.0,1.0,MEDIUM,4.0,True,,,1,True,False,False,80.346
+R,VER,5.0,1.0,MEDIUM,5.0,True,,,1,True,False,False,80.283
+R,VER,6.0,1.0,MEDIUM,6.0,True,,,1,True,False,False,80.402
+R,VER,7.0,1.0,MEDIUM,7.0,True,,,1,True,False,False,80.476
+R,VER,8.0,1.0,MEDIUM,8.0,True,,,1,True,False,False,79.894
+R,VER,9.0,1.0,MEDIUM,9.0,True,,,1,True,False,False,80.282
+R,VER,10.0,1.0,MEDIUM,10.0,True,,,1,True,False,False,80.334
+R,VER,11.0,1.0,MEDIUM,11.0,True,,,1,True,False,False,80.52
+R,VER,12.0,1.0,MEDIUM,12.0,True,,,1,True,False,False,80.442
+R,VER,13.0,1.0,MEDIUM,13.0,True,,,1,True,False,False,80.178
+R,VER,14.0,1.0,MEDIUM,14.0,True,,,1,True,False,False,80.378
+R,VER,15.0,1.0,MEDIUM,15.0,True,,,1,True,False,False,80.282
+R,VER,16.0,1.0,MEDIUM,16.0,True,,,1,True,False,False,80.186
+R,VER,17.0,1.0,MEDIUM,17.0,True,,,1,True,False,False,80.344
+R,VER,18.0,1.0,MEDIUM,18.0,True,,,1,True,False,False,80.258
+R,VER,19.0,1.0,MEDIUM,19.0,True,,,1,True,False,False,80.068
+R,VER,20.0,1.0,MEDIUM,20.0,True,,,1,True,False,False,79.988
+R,VER,21.0,1.0,MEDIUM,21.0,True,,,1,True,False,False,80.087
+R,VER,22.0,1.0,MEDIUM,22.0,True,,,1,True,False,False,79.869
+R,VER,23.0,1.0,MEDIUM,23.0,True,,,1,True,False,False,80.098
+R,VER,24.0,1.0,MEDIUM,24.0,True,,,1,True,False,False,79.946
+R,VER,25.0,1.0,MEDIUM,25.0,True,,,1,True,False,False,79.973
+R,VER,26.0,1.0,MEDIUM,26.0,True,0 days 01:37:06.753000,,1,False,False,False,83.843
+R,VER,27.0,2.0,HARD,1.0,True,,0 days 01:37:29.019000,1,False,False,False,98.427
+R,VER,28.0,2.0,HARD,2.0,True,,,1,True,False,False,78.707
+R,VER,29.0,2.0,HARD,3.0,True,,,1,True,False,False,78.86
+R,VER,30.0,2.0,HARD,4.0,True,,,1,True,False,False,78.976
+R,VER,31.0,2.0,HARD,5.0,True,,,1,True,False,False,79.165
+R,VER,32.0,2.0,HARD,6.0,True,,,1,True,False,False,78.878
+R,VER,33.0,2.0,HARD,7.0,True,,,1,True,False,False,79.189
+R,VER,34.0,2.0,HARD,8.0,True,,,1,True,False,False,78.806
+R,VER,35.0,2.0,HARD,9.0,True,,,1,True,False,False,78.89
+R,VER,36.0,2.0,HARD,10.0,True,,,1,True,False,False,78.789
+R,VER,37.0,2.0,HARD,11.0,True,,,1,True,False,False,79.026
+R,VER,38.0,2.0,HARD,12.0,True,,,1,True,False,False,79.417
+R,VER,39.0,2.0,HARD,13.0,True,,,1,True,True,False,79.322
+R,VER,40.0,2.0,HARD,14.0,True,,,1,True,False,False,79.388
+R,VER,41.0,2.0,HARD,15.0,True,,,1,True,False,False,79.53
+R,VER,42.0,2.0,HARD,16.0,True,,,1,True,False,False,79.092
+R,VER,43.0,2.0,HARD,17.0,True,,,1,True,False,False,78.912
+R,VER,44.0,2.0,HARD,18.0,True,,,1,True,False,False,78.97
+R,VER,45.0,2.0,HARD,19.0,True,,,1,True,True,False,79.104
+R,VER,46.0,2.0,HARD,20.0,True,,,1,True,False,False,78.84
+R,VER,47.0,2.0,HARD,21.0,True,,,1,True,False,False,79.109
+R,VER,48.0,2.0,HARD,22.0,True,,,1,True,False,False,78.953
+R,VER,49.0,2.0,HARD,23.0,True,,,1,True,False,False,79.093
+R,VER,50.0,2.0,HARD,24.0,True,,,1,True,False,False,79.221
+R,VER,51.0,2.0,HARD,25.0,True,,,1,True,False,False,78.768
+R,VER,52.0,2.0,HARD,26.0,True,0 days 02:11:45.029000,,1,False,False,False,82.849
+R,VER,53.0,3.0,SOFT,3.0,False,,0 days 02:12:07.388000,1,False,False,False,97.231
+R,VER,54.0,3.0,SOFT,4.0,False,,,1,True,False,False,77.473
+R,VER,55.0,3.0,SOFT,5.0,False,,,1,True,False,False,77.766
+R,VER,56.0,3.0,SOFT,6.0,False,,,1,True,True,False,77.183
+R,VER,57.0,3.0,SOFT,7.0,False,,,1,True,False,False,77.306
+R,VER,58.0,3.0,SOFT,8.0,False,,,1,True,False,False,77.502
+R,VER,59.0,3.0,SOFT,9.0,False,,,1,True,False,False,77.761
+R,VER,60.0,3.0,SOFT,10.0,False,,,1,True,False,False,78.205
+R,VER,61.0,3.0,SOFT,11.0,False,,,1,True,False,False,76.33
+R,VER,62.0,3.0,SOFT,12.0,False,,,1,True,False,False,78.014
+R,VER,63.0,3.0,SOFT,13.0,False,,,1,True,False,False,77.697
+R,VER,64.0,3.0,SOFT,14.0,False,,,1,True,False,False,78.559
+R,VER,65.0,3.0,SOFT,15.0,False,,,1,True,False,False,77.611
+R,VER,66.0,3.0,SOFT,16.0,False,,,1,True,False,False,77.708

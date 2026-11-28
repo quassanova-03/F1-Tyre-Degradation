@@ -1,0 +1,15 @@
+[project]
+name = "F1_SSM_Extension_1"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Splash1248", email = "kaulurikaushal@outlook.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "cmdstanpy==1.3.2",
+    "fastf1==3.9.2",
+    "matplotlib>=3.11.2",
+    "pandas>=2.3.3",
+]

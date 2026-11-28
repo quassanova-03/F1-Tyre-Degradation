@@ -1,0 +1,16 @@
+Session,Driver,LapNumber,Stint,Compound,TyreLife,FreshTyre,PitInTime,PitOutTime,TrackStatus,IsAccurate,Deleted,FastF1Generated,LapTimeSeconds,StintStartLap,PriorTyreLaps,StintLapNumber,TyreAgeAtLapStart,EstimatedFuelKg,Source
+R,PER,32,2,HARD,5,True,,,1,True,False,False,79.53,28,0,5,4,57.53846153846154,perez_race_proxy
+R,PER,33,2,HARD,6,True,,,1,True,False,False,79.337,28,0,6,5,55.84615384615385,perez_race_proxy
+R,PER,34,2,HARD,7,True,,,1,True,False,False,78.817,28,0,7,6,54.15384615384615,perez_race_proxy
+R,PER,35,2,HARD,8,True,,,1,True,False,False,78.784,28,0,8,7,52.46153846153846,perez_race_proxy
+R,PER,36,2,HARD,9,True,,,1,True,False,False,79.553,28,0,9,8,50.76923076923077,perez_race_proxy
+FP2,VER,13,4,MEDIUM,5,False,,,1,True,False,False,80.186,12,3,2,4,,practice
+FP2,VER,14,4,MEDIUM,6,False,,,1,True,False,False,79.654,12,3,3,5,,practice
+FP2,VER,15,4,MEDIUM,7,False,,,1,True,False,False,80.302,12,3,4,6,,practice
+FP2,VER,16,4,MEDIUM,8,False,,,1,True,False,False,80.349,12,3,5,7,,practice
+FP2,VER,17,4,MEDIUM,9,False,,,1,True,False,False,80.189,12,3,6,8,,practice
+FP2,VER,24,5,SOFT,5,False,,,1,True,False,False,79.17,23,3,2,4,,practice
+FP2,VER,25,5,SOFT,6,False,,,1,True,False,False,79.103,23,3,3,5,,practice
+FP2,VER,26,5,SOFT,7,False,,,1,True,False,False,79.48,23,3,4,6,,practice
+FP2,VER,27,5,SOFT,8,False,,,1,True,False,False,79.472,23,3,5,7,,practice
+FP2,VER,28,5,SOFT,9,False,,,1,True,False,False,79.583,23,3,6,8,,practice

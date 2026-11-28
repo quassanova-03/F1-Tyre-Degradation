@@ -1,0 +1,3 @@
+Model,Divergences,MaxTreeDepthHits,MaxRhat,MinBulkESS,MinTailESS,InSamplePredictive95Coverage,ReviewDiagnostics
+baseline,0,0,1.00402,2104.52,1613.83,0.9655172413793104,False
+freshness,0,0,1.00155,2264.08,2054.95,0.9655172413793104,False

@@ -1,0 +1,33 @@
+Model,Quantity,Tyre,Unit,Median,CrI95Low,CrI95High
+baseline,Fresh reset,HARD,s,77.1158165,75.5702098,78.277560675
+baseline,Fresh reset,MEDIUM,s,77.4555005,74.98231725000001,79.24044832499999
+baseline,Fresh reset,SOFT,s,76.85929300000001,76.238417175,77.436961825
+baseline,Race stint reset,HARD,s,77.1158165,75.5702098,78.277560675
+baseline,Race stint reset,MEDIUM,s,77.4555005,74.98231725000001,79.24044832499999
+baseline,Race stint reset,SOFT,s,76.85929300000001,76.238417175,77.436961825
+baseline,Degradation per lap,HARD,s/lap,0.0513087035,0.010980886925,0.09982150405
+baseline,Degradation per lap,MEDIUM,s/lap,0.028699761,0.0021146176674999998,0.078415266625
+baseline,Degradation per lap,SOFT,s/lap,0.07637527050000001,0.017216457975,0.1410612969999998
+baseline,Prior-use adjustment,HARD,s,0.0,0.0,0.0
+baseline,Prior-use adjustment,MEDIUM,s,0.0,0.0,0.0
+baseline,Prior-use adjustment,SOFT,s,0.0,0.0,0.0
+baseline,Fresh reset gap,Hard minus medium,s,-0.32339950000000073,-1.1718760249999978,0.7623522000000001
+baseline,Fresh reset gap,Soft minus medium,s,-0.5929509999999993,-2.087682199999999,1.450925724999994
+baseline,Race stint reset gap,Hard minus medium,s,-0.32339950000000073,-1.1718760249999978,0.7623522000000001
+baseline,Race stint reset gap,Soft minus medium,s,-0.5929509999999993,-2.087682199999999,1.450925724999994
+freshness,Fresh reset,HARD,s,77.1091845,75.59228329999999,78.1972599
+freshness,Fresh reset,MEDIUM,s,77.4296575,74.941985375,79.121179275
+freshness,Fresh reset,SOFT,s,76.71399400000001,75.968317925,77.358979275
+freshness,Race stint reset,HARD,s,77.1091845,75.59228329999999,78.1972599
+freshness,Race stint reset,MEDIUM,s,77.4296575,74.941985375,79.121179275
+freshness,Race stint reset,SOFT,s,76.861585138,76.21801965200001,77.4255363683
+freshness,Degradation per lap,HARD,s/lap,0.052210704499999996,0.0132539627,0.10117160824999999
+freshness,Degradation per lap,MEDIUM,s/lap,0.0289262685,0.0023618768825,0.07755044364999997
+freshness,Degradation per lap,SOFT,s/lap,0.07476961500000001,0.015484311399999999,0.14010719324999998
+freshness,Prior-use adjustment,HARD,s,0.0,0.0,0.0
+freshness,Prior-use adjustment,MEDIUM,s,0.0,0.0,0.0
+freshness,Prior-use adjustment,SOFT,s,0.14953923000000002,0.030968622799999998,0.28021438649999997
+freshness,Fresh reset gap,Hard minus medium,s,-0.31489299999999787,-1.1519464000000017,0.7844916750000019
+freshness,Fresh reset gap,Soft minus medium,s,-0.7000625000000014,-2.0884596750000037,1.2937417499999972
+freshness,Race stint reset gap,Hard minus medium,s,-0.31489299999999787,-1.1519464000000017,0.7844916750000019
+freshness,Race stint reset gap,Soft minus medium,s,-0.5518976310000028,-1.9658388708499916,1.5144874581999894
