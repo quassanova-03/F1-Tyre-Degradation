@@ -1,0 +1,13 @@
+{
+  "quick": true,
+  "chains": 2,
+  "warmup_per_chain": 200,
+  "draws_per_chain": 100,
+  "seed": 2023,
+  "hard_anchor_sd": 1.25,
+  "first_allowed_lap": 38,
+  "forecast_laps": [
+    47,
+    54
+  ]
+}
