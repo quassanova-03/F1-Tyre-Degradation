@@ -125,3 +125,24 @@ The model estimated a **0.150 s prior-use penalty** for the soft set (95% credib
 - Cappello, C., & Hoegh, A. (2026). [A state-space approach to modeling tire degradation in Formula 1 racing](https://doi.org/10.1177/22150218261446170). *Journal of Sports Analytics*.
 - Heilmeier, A., Thomaser, A., Graf, M., & Betz, J. (2020). [Virtual Strategy Engineer](https://doi.org/10.3390/app10217805). *Applied Sciences, 10*(21), 7805.
 - [FastF1](https://github.com/theOehrly/Fast-F1).
+
+
+## Outputs and results analysis
+
+### Figure 1. Starting pace relative to the medium stint
+
+![Posterior reset gaps for hard and soft tyres relative to mediums](results/20261128T202137_273793Z/reset_gaps.png)
+
+Dots show posterior medians and whiskers show 95% credible intervals. Negative gaps indicate quicker estimated starting pace than the medium stint. Both models give similar gaps for the sets Verstappen actually fitted, and all four intervals include zero. The model estimated a 0.150 s prior-use penalty for the soft set's two earlier laps (95% credible interval 0.031–0.280 s). This is a model-based adjustment under constant degradation. The inferred fresh-equivalent soft pace changed more than the inferred starting pace of the used set.
+
+### Figure 2. Estimated degradation by compound
+
+![Posterior degradation rates by compound for both models](results/figures/degradation_by_compound.png)
+
+The y-axis shows the estimated change in latent lap time per additional lap on the set. Dots show posterior medians and whiskers show 95% credible intervals. The age-adjusted medians were approximately 0.029 s per lap for medium, 0.052 for hard, and 0.075 for soft. Estimates changed little between models. The intervals are wide, and each compound was used in a different phase of a single race. The median ordering describes this case study.
+
+### Figure 3. One-step-ahead forecast errors
+
+![Absolute forecast errors by held-out race lap and compound](results/figures/held_out_forecast_errors.png)
+
+Each bar is the absolute error in seconds for a forecast made using eligible earlier observations. Across eight late-stint targets, RMSPE was 0.3995 s for the baseline and 0.3992 s for the age-adjusted model. Lap 54 was scored separately as the first usable lap on the used soft set. Its error increased from 0.516 s to 0.718 s with the adjustment. Both fits for lap 47 had sampling divergences. Medium laps were outside the evaluation window because Pérez's race-derived hard anchor was only available later in the race.
