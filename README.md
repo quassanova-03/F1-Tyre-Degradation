@@ -1,5 +1,16 @@
 # Tyre degradation at the 2023 Spanish Grand Prix
 
+**Essentials of Data Science Group Project**
+
+- [Project demonstration video](PASTE_YOUTUBE_URL_HERE)
+- [Final project report](PASTE_REPORT_URL_HERE)
+- **Visualisation notebook** — add the Colab or GitHub notebook link here once uploaded.
+
+## Project overview
+
+When a Formula 1 driver pits, the replacement tyres may already have laps on them. We test how accounting for that prior use changes estimates of starting pace, tyre degradation, and lap-time forecasts.
+
+We adapt Cappello and Hoegh’s Bayesian state-space model and apply it to Max Verstappen’s 2023 Spanish Grand Prix. Verstappen ran fresh mediums, fresh hards, and a soft set that had already completed two laps.
 
 
 ## Project files
