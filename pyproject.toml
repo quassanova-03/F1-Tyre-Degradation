@@ -1,11 +1,9 @@
 [project]
 name = "F1_SSM_Extension_1"
 version = "0.1.0"
-description = "Add your description here"
+description = "Tyre degradation at the 2023 Spanish Grand Prix"
 readme = "README.md"
-authors = [
-    { name = "Splash1248", email = "kaulurikaushal@outlook.com" }
-]
+
 requires-python = ">=3.14"
 dependencies = [
     "cmdstanpy==1.3.2",
