@@ -97,3 +97,31 @@ For each forecast, the script fits on eligible race times strictly before the ta
 | `results/forecasts/<run>/run_settings.json` | Sampler settings and the list of forecast laps. |
 
 RMSPE and MAE measure point-forecast error in seconds. CRPS also accounts for the spread of the predicted lap times. Lower values indicate better forecasts. Use the held-out scores to compare predictive performance and the full fits to describe the estimated reset and degradation.
+
+
+## Dataset and model comparison
+
+FastF1 supplied [practice and race timing for Verstappen and Pérez](data/spanish_gp_2023_raw.csv). Both models retain all 66 race laps on Verstappen’s timeline and use 59 lap times for fitting. The same [pace anchors](data/pace_priors.csv) are used in both fits. They come from Verstappen’s FP2 medium and soft runs and Pérez’s hard-tyre race stint.
+
+The baseline resets to the fitted starting pace for the incoming compound. The age-adjusted model adds the number of prior laps on the set multiplied by the fitted compound-specific degradation rate. The adjustment applies to Verstappen’s used soft set, which had two prior laps.
+
+[Processed race laps](data/verstappen_race_model.csv) · [Laps used to estimate the pace anchors](data/prior_laps.csv)
+
+## Key findings
+
+| Measure | Baseline | Age-adjusted |
+| --- | ---: | ---: |
+| Estimated fresh-equivalent soft pace | 76.859 s | 76.714 s |
+| Estimated starting pace of the fitted soft set | 76.859 s | 76.862 s |
+| RMSPE across eight held-out late-stint laps | 0.3995 s | 0.3992 s |
+| Absolute forecast error on lap 54, the first usable soft lap | 0.516 s | 0.718 s |
+
+The model estimated a **0.150 s prior-use penalty** for the soft set (95% credible interval of 0.031–0.280 s). The adjustment mostly changed the estimated fresh-equivalent soft pace. The estimated pace of the set Verstappen actually fitted and late-stint forecast error changed very little. Lap 54 was evaluated separately. Both models had sampling divergences in the lap 47 forecast fit.
+
+[Posterior estimates](results/20261128T202137_273793Z/comparison.csv) · [Reset-gap plot](results/20261128T202137_273793Z/reset_gaps.png) · [Forecast metrics](results/forecasts/full_20261129T162056_118535Z/forecast_metrics.csv) · [Per-lap forecasts](results/forecasts/full_20261129T162056_118535Z/forecast_laps.csv)
+
+## References
+
+- Cappello, C., & Hoegh, A. (2026). [A state-space approach to modeling tire degradation in Formula 1 racing](https://doi.org/10.1177/22150218261446170). *Journal of Sports Analytics*.
+- Heilmeier, A., Thomaser, A., Graf, M., & Betz, J. (2020). [Virtual Strategy Engineer](https://doi.org/10.3390/app10217805). *Applied Sciences, 10*(21), 7805.
+- [FastF1](https://github.com/theOehrly/Fast-F1).
