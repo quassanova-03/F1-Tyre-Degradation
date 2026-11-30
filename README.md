@@ -3,7 +3,6 @@
 **Essentials of Data Science Group Project**
 
 - [Project demonstration video](https://www.youtube.com/watch?v=V7vJWIi2bX0)
-- [Final project report](https://docs.google.com/document/d/1ORtppaQXtEb85kv6hks4-PcMTdvnfSigP-eEEweXvoE/edit?tab=t.0)
 - [Visualisation notebook](https://colab.research.google.com/drive/1DmKUtQ7cO29PhqAbHGTI2visvTzj-WDL#scrollTo=BpPZe5JBbga-)
 
 ## Project overview
